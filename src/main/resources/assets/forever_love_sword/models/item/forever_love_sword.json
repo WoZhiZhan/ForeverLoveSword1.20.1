@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "forever_love_sword:item/forever_love_sword"
+  }
+}
